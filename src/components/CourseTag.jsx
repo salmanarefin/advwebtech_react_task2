@@ -2,7 +2,7 @@ import PropTypes from "prop-types";
 
 function CourseTag({ courseName, color }) {
     return (
-        <span style={{ backgroundColor: color, padding: "5px", borderRadius: "10px", color: "white" }}>
+        <span className="course-tag" style={{ backgroundColor: color }}>
             {courseName}
         </span>
     );

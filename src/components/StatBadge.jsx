@@ -2,9 +2,9 @@ import PropTypes from "prop-types";
 
 function StatBadge({ label, value }) {
     return (
-        <div>
-            <p>{label}</p>
-            <h4>{value}</h4>
+        <div className="stat-badge">
+            <span>{label}</span>
+            <strong>{value}</strong>
         </div>
     );
 }
